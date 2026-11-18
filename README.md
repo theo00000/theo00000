@@ -1,72 +1,45 @@
-<h1 align="center">Hi, I'm Wesly Rismahadi 👋</h1>
+# Hi, I'm Wesly 👋
 
-<p align="center">
-  Informatics Student BINUS University Online • Software Engineering Enthusiast • Web Developer
-</p>
+**Computer Science Student @ BINUS University | Aspiring Software Engineer | Fullstack & AI Development**
 
-<p align="center">
-  I enjoy building practical digital products, solving real-world problems, and learning how software can create impact.
-</p>
+I enjoy building applications that solve practical problems—from user-facing experiences to backend services, databases, and AI-powered features. I'm especially interested in **software engineering, fullstack development, and applied AI**, with a focus on learning how to build systems that are reliable, maintainable, and useful.
 
----
+I'm currently pursuing a **B.Sc. in Computer Science at BINUS University** (expected 2028) and exploring **software engineering internship opportunities**.
 
-## 🚀 About Me
+### 🔭 What I'm working on
 
-I'm an Informatics student with a strong interest in **Software Engineering**, especially in web development, system design basics, API integration, and product-oriented problem solving.
+- Building and evaluating retrieval-based AI features, including grounded answers, guardrails, and test cases.
+- Strengthening my backend engineering skills through API design, data modeling, and debugging.
+- Improving project documentation, automated testing, and deployment workflows.
 
-I am currently improving my skills in building structured, usable, and maintainable software projects using **TypeScript, JavaScript, Java, React, Next.js, HTML, CSS, Git, and GitHub**.
+### 🛠️ Tech stack
 
-My goal is to grow as a developer who not only writes code, but also understands users, product flow, collaboration, and real-world problem solving.
+**Languages:** TypeScript, JavaScript, Python, SQL  
+**Frontend:** React, Next.js, Tailwind CSS, HTML, CSS  
+**Backend & APIs:** Node.js, Express.js, REST APIs  
+**Databases:** PostgreSQL, MongoDB, SQLite / libSQL  
+**Tools:** Git, GitHub, Docker, Vercel  
+**Exploring:** Retrieval-augmented generation (RAG), AI evaluation, computer vision, Go
 
----
+### 🚀 Featured projects
 
-## 🧠 Current Focus
+| Project | What I built / explored | Tech |
+| --- | --- | --- |
+| **[ApplyFlow AI](https://github.com/theo00000/applyflow-ai)** | Opportunity discovery and AI-assisted Q&A using semantic retrieval, scope guardrails, and an evaluation script. The repository includes a recorded **8/8 passing result on a small, scripted test suite using simulated opportunity data**—not a production benchmark. | Next.js, TypeScript, PostgreSQL, AI APIs |
+| **[Learning Support Platform](https://github.com/theo00000/learning-support-platform)** | Fullstack learning application with authentication, protected routes, progress tracking, and an AI study assistant grounded in stored learning materials. | React, Express, MongoDB, JWT, Gemini API |
+| **[Personal Habit Tracker](https://github.com/theo00000/personal-habit-tracker)** | Habit tracking with a Go REST API, optimistic UI updates, offline completion queue, and idempotent updates. | React, Go, Docker |
+| **[Cutella Presto](https://github.com/theo00000/cutella-presto-website)** | Small-business website with a product catalog and administrative content-management workflows. | Next.js, TypeScript, Supabase |
 
-- Building portfolio-ready software projects
-- Improving clean code and project structure
-- Learning frontend architecture with React and Next.js
-- Practicing API integration and role-based application flow
+**Also exploring:** [Road Marking Detection](https://github.com/theo00000/lane-line-detection-v1) — OpenCV baseline and YOLO11n experiments, with documented validation results, failure cases, and limitations.
 
----
+### 🤝 Beyond code
 
-## 🛠️ Tech Stack
+I serve as **Head of Media Creative & Design Division at HIMCOMSCI, BINUS University**, coordinating creative work, design reviews, and team deliverables. This experience has helped me practice collaboration, planning, and communicating ideas across a team.
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/Java-20232A?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-20232A?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-20232A?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-20232A?style=for-the-badge&logo=css3&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/Git-20232A?style=for-the-badge&logo=git&logoColor=F05032" />
-</p>
+### 📫 Let's connect
 
----
+- **Portfolio:** [wesly-portfolio.vercel.app](https://wesly-portfolio.vercel.app)
+- **LinkedIn:** [linkedin.com/in/wesly-rismahadi](https://www.linkedin.com/in/wesly-rismahadi/)
+- **Email:** [weslyadam856@gmail.com](mailto:weslyadam856@gmail.com)
 
-## 📌 Featured Projects
-
-### 📚 Learning Support Platform  
-A learning support platform designed to help students access learning materials and manage study activities.
-
-**Tech:** JavaScript, Web Development
-
----
-
-### 📖 Library Management System  
-A Java-based library management system project created to practice object-oriented programming, data management, and application logic.
-
-**Tech:** Java, OOP
-
----
-
-## 🎯 What I'm Learning
-
-```txt
-Software Engineering
-Frontend Development
-API Integration
-System Design Basics
-Product Thinking
-Clean Code
-Collaboration
+> I value clear thinking, continuous learning, and building things that work beyond the demo.
