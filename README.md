@@ -1,45 +1,76 @@
-# Hi, I'm Wesly 👋
+## Learning log
 
-**Computer Science Student @ BINUS University | Aspiring Software Engineer | Fullstack & AI Development**
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=theo00000"><img src="https://www.gitskins.com/api/section/hero?username=theo00000&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122729640%3Fu%3D91f8f4712b8cc5548402a61677f81afeee16c469%26v%3D4" alt="theo00000 hero visual" /></a>
+</p>
 
-I enjoy building applications that solve practical problems—from user-facing experiences to backend services, databases, and AI-powered features. I'm especially interested in **software engineering, fullstack development, and applied AI**, with a focus on learning how to build systems that are reliable, maintainable, and useful.
+**Wesly Rismahadi** · Frontend or full-stack engineer
 
-I'm currently pursuing a **B.Sc. in Computer Science at BINUS University** (expected 2028) and exploring **software engineering internship opportunities**.
+## Currently learning
 
-### 🔭 What I'm working on
+> Computer Science @ BINUS | Aspiring Software Engineer | Full-Stack &amp; AI Development | Open to Internships
 
-- Building and evaluating retrieval-based AI features, including grounded answers, guardrails, and test cases.
-- Strengthening my backend engineering skills through API design, data modeling, and debugging.
-- Improving project documentation, automated testing, and deployment workflows.
+**Learning next**
 
-### 🛠️ Tech stack
+- Jupyter Notebook
+- TypeScript
+- JavaScript
 
-**Languages:** TypeScript, JavaScript, Python, SQL  
-**Frontend:** React, Next.js, Tailwind CSS, HTML, CSS  
-**Backend & APIs:** Node.js, Express.js, REST APIs  
-**Databases:** PostgreSQL, MongoDB, SQLite / libSQL  
-**Tools:** Git, GitHub, Docker, Vercel  
-**Exploring:** Retrieval-augmented generation (RAG), AI evaluation, computer vision, Go
+📍 Based in **Indonesia** · 👥 **11** followers · **19** following
 
-### 🚀 Featured projects
+## Tools I’m practicing
 
-| Project | What I built / explored | Tech |
-| --- | --- | --- |
-| **[ApplyFlow AI](https://github.com/theo00000/applyflow-ai)** | Opportunity discovery and AI-assisted Q&A using semantic retrieval, scope guardrails, and an evaluation script. The repository includes a recorded **8/8 passing result on a small, scripted test suite using simulated opportunity data**—not a production benchmark. | Next.js, TypeScript, PostgreSQL, AI APIs |
-| **[Learning Support Platform](https://github.com/theo00000/learning-support-platform)** | Fullstack learning application with authentication, protected routes, progress tracking, and an AI study assistant grounded in stored learning materials. | React, Express, MongoDB, JWT, Gemini API |
-| **[Personal Habit Tracker](https://github.com/theo00000/personal-habit-tracker)** | Habit tracking with a Go REST API, optimistic UI updates, offline completion queue, and idempotent updates. | React, Go, Docker |
-| **[Cutella Presto](https://github.com/theo00000/cutella-presto-website)** | Small-business website with a product catalog and administrative content-management workflows. | Next.js, TypeScript, Supabase |
+- **Jupyter Notebook** · 64%
+- **TypeScript** · 13%
+- **JavaScript** · 7%
+- **CSS** · 5%
+- **Java** · 5%
+- **HTML** · 4%
+- **Go** · 2%
+- **Python** · 1%
 
-**Also exploring:** [Road Marking Detection](https://github.com/theo00000/lane-line-detection-v1) — OpenCV baseline and YOLO11n experiments, with documented validation results, failure cases, and limitations.
+## Projects in progress
 
-### 🤝 Beyond code
+<details>
+<summary><b>learning-support-platform</b> · JavaScript</summary>
 
-I serve as **Head of Media Creative & Design Division at HIMCOMSCI, BINUS University**, coordinating creative work, design reviews, and team deliverables. This experience has helped me practice collaboration, planning, and communicating ideas across a team.
+Fullstack web and mobile learning platform built with React, Expo, Express, MongoDB, JWT authentication, and progress tracking.<br/>
+⭐ 0 · 🍴 0
 
-### 📫 Let's connect
+[View repository](https://github.com/theo00000/learning-support-platform)
+</details>
 
-- **Portfolio:** [wesly-portfolio.vercel.app](https://wesly-portfolio.vercel.app)
-- **LinkedIn:** [linkedin.com/in/wesly-rismahadi](https://www.linkedin.com/in/wesly-rismahadi/)
-- **Email:** [weslyadam856@gmail.com](mailto:weslyadam856@gmail.com)
+<details>
+<summary><b>applyflow-ai</b> · TypeScript</summary>
 
-> I value clear thinking, continuous learning, and building things that work beyond the demo.
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/theo00000/applyflow-ai)
+</details>
+
+## Progress so far
+
+- **Current streak:** 0 days
+- **Longest streak:** 6 days
+- **Active days:** 65 days
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=theo00000&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122729640%3Fu%3D91f8f4712b8cc5548402a61677f81afeee16c469%26v%3D4" alt="theo00000 stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=theo00000&theme=neon" alt="theo00000 contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=theo00000&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122729640%3Fu%3D91f8f4712b8cc5548402a61677f81afeee16c469%26v%3D4" alt="theo00000 social visual" />
+</p>
+
+<a href="https://github.com/theo00000">GitHub</a>
+
+<p align="center"><sub>Wesly Rismahadi · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=theo00000">GitSkins</a></sub></p>
